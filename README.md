@@ -331,3 +331,14 @@ Areas where community input is especially valued:
 - Ontology expansions for underrepresented topics
 - Translations in additional languages
 - Integration examples (notebooks, downstream models)
+
+---
+
+## Contact
+
+**Ahmad Bilal**
+
+- Website: [ahmad-bilal.vercel.app](https://ahmad-bilal.vercel.app/)
+- GitHub: [github.com/dev-ahmadbilal](https://github.com/dev-ahmadbilal)
+- LinkedIn: [linkedin.com/in/dev-ahmad-bilal](https://www.linkedin.com/in/dev-ahmad-bilal)
+- Email: ahmadbilal.3491@gmail.com
