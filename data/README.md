@@ -122,10 +122,10 @@ print(mercy_verses[["surah", "ayah", "eng"]].head())
 ## Citation
 
 ```bibtex
-@dataset{qsac2025,
-  author    = {YOUR NAME},
+@dataset{qsac2026,
+  author    = {Ahmad Bilal},
   title     = {QSAC: Quran Semantic Annotation Corpus},
-  year      = {2025},
+  year      = {2026},
   publisher = {HuggingFace},
   version   = {1.0},
   url       = {https://huggingface.co/datasets/YOUR_USERNAME/qsac}

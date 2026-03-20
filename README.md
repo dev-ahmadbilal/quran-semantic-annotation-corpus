@@ -3,8 +3,8 @@
 > A multi-level semantic tagging dataset of all 6,236 Quranic verses, annotated across domains, categories, and fine-grained topics using a purpose-built ontology.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Dataset on HuggingFace](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/YOUR_USERNAME/qsac)
-[![Dataset on Kaggle](https://img.shields.io/badge/Kaggle-Dataset-blue)](https://www.kaggle.com/datasets/YOUR_USERNAME/qsac)
+[![Dataset on HuggingFace](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/ahmadbilal-dev/qsac)
+[![Dataset on Kaggle](https://img.shields.io/badge/Kaggle-Dataset-blue)](https://www.kaggle.com/datasets/ahmadbilal291/qsac)
 
 ---
 
@@ -291,13 +291,13 @@ See [`scripts/README.md`](scripts/README.md) for full usage documentation of eac
 If you use QSAC in your research or project, please cite:
 
 ```bibtex
-@dataset{qsac2025,
-  author    = {YOUR NAME},
+@dataset{qsac2026,
+  author    = {Ahmad Bilal},
   title     = {QSAC: Quran Semantic Annotation Corpus},
-  year      = {2025},
+  year      = {2026},
   publisher = {GitHub / HuggingFace},
   version   = {1.0},
-  url       = {https://github.com/YOUR_USERNAME/qsac}
+  url       = {https://github.com/dev-ahmadbilal/quran-semantic-annotation-corpus}
 }
 ```
 
@@ -311,6 +311,14 @@ A `CITATION.cff` file is included for automatic citation support on GitHub.
 - **Scripts:** [MIT License](LICENSE)
 
 You are free to share and adapt the material for any purpose, provided appropriate credit is given.
+
+---
+
+## Disclaimer
+
+This dataset was produced through a combination of LLM-assisted annotation and human review. Like any human endeavour, it is not free from error — a verse may carry an imprecise tag, a tag boundary in the ontology may overlap, or an edge case may have been annotated inconsistently.
+
+If you spot a mistake — whether in a verse's tags, an ontology description, or a keyword — please raise a GitHub Issue or open a Pull Request. Every correction improves the dataset for everyone, and all contributions are genuinely appreciated.
 
 ---
 

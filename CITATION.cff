@@ -9,13 +9,13 @@ abstract: >
   the hierarchical QSAC ontology spanning Islamic theology, jurisprudence,
   ethics, eschatology, history, and more.
 authors:
-  - family-names: "YOUR LAST NAME"
-    given-names: "YOUR FIRST NAME"
+  - family-names: "Ahmad Bilal"
+    given-names: "Ahmad Bilal"
 version: "1.0"
-date-released: "2025-01-01"
+date-released: "2026-03-20"
 license: CC-BY-4.0
-repository-code: "https://github.com/YOUR_USERNAME/qsac"
-url: "https://github.com/YOUR_USERNAME/qsac"
+repository-code: "https://github.com/dev-ahmadbilal/quran-semantic-annotation-corpus"
+url: "https://github.com/dev-ahmadbilal/quran-semantic-annotation-corpus"
 keywords:
   - quran
   - natural language processing
