@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or ontology, please cite it as below."
+type: dataset
+title: "QSAC: Quran Semantic Annotation Corpus"
+abstract: >
+  A multi-level semantic annotation dataset of all 6,236 Quranic verses
+  across 114 surahs. Each verse is paired with its Arabic text, English
+  translation (Saheeh International), and 1–5 thematic tags drawn from
+  the hierarchical QSAC ontology spanning Islamic theology, jurisprudence,
+  ethics, eschatology, history, and more.
+authors:
+  - family-names: "YOUR LAST NAME"
+    given-names: "YOUR FIRST NAME"
+version: "1.0"
+date-released: "2025-01-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/YOUR_USERNAME/qsac"
+url: "https://github.com/YOUR_USERNAME/qsac"
+keywords:
+  - quran
+  - natural language processing
+  - semantic annotation
+  - ontology
+  - Islamic studies
+  - multi-label classification
+  - Arabic NLP
+  - dataset

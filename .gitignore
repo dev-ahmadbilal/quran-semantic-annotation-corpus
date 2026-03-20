@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Intermediate / output files produced by scripts
+output/
+split/
+processed/
+*.min.json
+invalid_tags.csv
+file_b_updated.csv
+merged.csv
+
+# Secrets / credentials
+.env
+*.key
+secrets.json
+
+# Claude Code
+.claude/settings.local.json
