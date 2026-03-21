@@ -3,8 +3,10 @@
 > A multi-level semantic tagging dataset of all 6,236 Quranic verses, annotated across domains, categories, and fine-grained topics using a purpose-built ontology.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Dataset on HuggingFace](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/ahmadbilal-dev/qsac)
-[![Dataset on Kaggle](https://img.shields.io/badge/Kaggle-Dataset-blue)](https://www.kaggle.com/datasets/ahmadbilal291/qsac)
+[![Dataset on HuggingFace](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/ahmadbilal-dev/quran-semantic-annotation-corpus)
+[![Dataset on Kaggle](https://img.shields.io/badge/Kaggle-Dataset-blue)](https://www.kaggle.com/datasets/ahmadbilal291/quran-semantic-annotation-corpus)
+
+![QSAC Cover](qsac-cover.png)
 
 ---
 
